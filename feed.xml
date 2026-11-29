@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A static host cannot redirect a feed, so a reader still subscribed here gets one last item with the new address. -->
+<rss version="2.0">
+  <channel>
+    <title>Hale blog</title>
+    <link>https://hale.ngo/blog/</link>
+    <description>The Hale blog moved to hale.ngo/blog. Subscribe to https://hale.ngo/blog/feed.xml for new posts.</description>
+    <language>en</language>
+    <item>
+      <title>The Hale blog moved to hale.ngo/blog</title>
+      <link>https://hale.ngo/blog/</link>
+      <guid isPermaLink="false">blog.hale.ngo-moved-to-hale.ngo-blog</guid>
+      <description>This feed is no longer updated. The new feed is https://hale.ngo/blog/feed.xml.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
