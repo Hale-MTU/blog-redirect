@@ -11,3 +11,7 @@ Nothing here is built. A page added to the blog after the move never had an addr
 ## GitHub Pages
 
 In Settings, Pages: deploy from the `main` branch, folder `/`, custom domain `blog.hale.ngo` (the `CNAME` file), "Enforce HTTPS" on once the certificate is issued. In DNS, `blog` stays a `CNAME` record on hale.ngo pointing to `hale-mtu.github.io`. `.nojekyll` keeps Pages from running Jekyll over the files.
+
+## License
+
+Licensed under the [`GNU Affero General Public License v3.0 or later`](LICENSE).
